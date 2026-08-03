@@ -1,0 +1,22 @@
+{
+  "name": "preview-helper",
+  "displayName": "GiftKey Preview Helper",
+  "description": "Opens the local GiftKey preview in VS Code Simple Browser.",
+  "version": "0.0.1",
+  "publisher": "giftkey",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onUri"
+  ],
+  "main": "./extension.js",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  }
+}
